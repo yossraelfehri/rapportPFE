@@ -871,7 +871,7 @@ classDiagram
 sequenceDiagram
     actor U as User
     participant FE as Frontend
-    participant API as Node.js (api-proxy.js)
+    participant API as api-proxy
     participant C as Zoho Creator
     participant WF as Add_User Workflow
     participant EMAIL as Email Service
@@ -925,8 +925,8 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor U as User
-    participant FE as profile.html
-    participant API as Node.js
+    participant FE as profile
+    participant API as api-proxy
     participant C as Zoho Creator
 
     U->>FE: Fills profile update form (name, email, phone, optional password)
@@ -946,8 +946,8 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor ADM as Administrator
-    participant FE as admin_users.html
-    participant API as Node.js
+    participant FE as admin_users
+    participant API as api-proxy
     participant C as Zoho Creator
 
     ADM->>FE: Clicks Delete on user row
